@@ -1,0 +1,158 @@
+Build a fully functional and professional fitness tracker website named ForgeFit, designed with a futuristic, modern, and dark-themed UI. The website should be highly responsive and interactive for users across all platforms (mobile, tablet, desktop). Use HTML, CSS, JavaScript, Tailwind CSS, and Bootstrap for the front end, and implement smooth animations and transitions for a high-end user experience. The UI should be accessible and intuitive for both beginners and fitness enthusiasts.
+
+On the backend, use Node.js with Express.js and a MongoDB database (or your preferred NoSQL/SQL DB) to store user data, calorie logs, workout progress, preferences, and more. Add RESTful APIs for frontend-backend communication and external API integrations.
+
+The website must include user authentication (sign up/login), session handling, and secure password storage using hashing (e.g., bcrypt).
+
+✅ Website Name: ForgeFit
+🎯 Goals:
+Industry-level fitness platform with advanced UI/UX
+
+All data stored persistently and securely
+
+External APIs used for food data and nutrition
+
+🧩 Features & Pages:
+1. Maintenance Calories Calculator
+Collect user input: gender, age, weight, height, activity level
+
+Calculate and display:
+
+Maintenance Calories
+
+Calories to lose weight
+
+Calories to gain weight
+
+Animated input form with live feedback
+
+2. Daily Calories and Water Intake Tracker
+Allow users to:
+
+Add meals with food names (with autocomplete)
+
+Add water intake (in ml or glasses)
+
+Integrate a worldwide food database API like Edamam/FatSecret/Nutritionix to fetch nutrition data
+
+Display:
+
+Total calories consumed
+
+Macronutrients breakdown (carbs, fats, proteins)
+
+Daily goal progress
+
+3. Smart Meal Suggestions
+Users input available ingredients or food names
+
+Get meal options and nutritional values based on availability
+
+API-based dynamic food list with autocomplete
+
+Suggestions displayed as interactive cards with hover effects
+
+4. Workout Plan Generator
+Input:
+
+Days per week user can train
+
+Gym experience level (beginner, intermediate, advanced)
+
+Suggest workout plans with:
+
+Day-wise splits
+
+Exercise types
+
+Sets & reps
+
+Provide download or print option
+
+5. Workout Progress Tracker
+Track:
+
+Exercises done
+
+Sets, reps, weight used
+
+Notes
+
+Graph/chart view of progress using Chart.js or similar
+
+Store and update logs in DB
+
+6. Hypertrophy & Muscle Gain Blogs
+Dynamic blog section for:
+
+Muscle-building techniques
+
+Nutrition tips
+
+Workout science
+
+Admin panel to add/edit/delete blogs
+
+🧠 Tech Stack:
+Frontend: HTML5, CSS3, JavaScript ES6, Bootstrap 5, Tailwind CSS 3, AOS (Animate on Scroll), GSAP
+
+Backend: Node.js, Express.js
+
+Database: MongoDB (or PostgreSQL/MySQL if needed)
+
+Authentication: JWT or Passport.js
+
+Food API Integration: Nutritionix or Edamam
+
+Progress Charts: Chart.js or ApexCharts
+
+Deployment Ready
+
+🗂 Folder Structure:
+pgsql
+Copy
+Edit
+ForgeFit/
+├── frontend/
+│   ├── index.html
+│   ├── calculator.html
+│   ├── tracker.html
+│   ├── workouts.html
+│   ├── progress.html
+│   ├── blogs.html
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+├── backend/
+│   ├── server.js
+│   ├── routes/
+│   │   └── auth.js
+│   │   └── food.js
+│   │   └── workouts.js
+│   ├── controllers/
+│   ├── models/
+│   ├── middleware/
+├── public/
+│   └── assets/ (images, icons, animations)
+├── .env
+└── package.json
+✨ Notes:
+Include login/signup with JWT auth or Passport
+
+Use smooth scrolls, hover effects, and responsive cards
+
+Ensure pages load fast and are SEO-friendly
+
+Add error handling and form validations
+
+Provide placeholder dummy data where APIs are needed if keys are unavailable
+
+📦 Final Deliverables:
+Complete source code (frontend + backend + DB schema)
+
+README file with setup instructions
+
+Deployed version URL (optional)
+
+API documentation (Swagger or simple JSON-based)
